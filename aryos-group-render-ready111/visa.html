@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check Your Visa Status — Aryos Group</title>
+  <meta name="description" content="Enter your Aryos Group visa key to see the current status of your application, the reference number and what happens next.">
+  <meta name="theme-color" content="#00396A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Hanken+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" data-header>
+  <div class="container header__inner">
+
+    <a class="back-btn" href="index.html" data-back
+       aria-label="Go back to the previous page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7"/></svg>
+      <span class="back-btn__label">Back</span>
+    </a>
+
+    <a class="logo" href="index.html" aria-label="Aryos Group — home">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <span class="logo__text">
+        <span class="logo__name">ARYOS</span>
+        <span class="logo__sub">GROUP</span>
+      </span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="visa.html" aria-current="page">Visa Status</a></li>
+        <li><a href="employers.html">Employers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--primary btn--sm header__cta" href="contact.html">Contact us</a>
+
+    <button class="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="nav-toggle__label">Menu</span>
+    </button>
+
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+    <nav aria-label="Mobile">
+      <ul class="mobile-nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="visa.html" aria-current="page">Visa Status</a></li>
+        <li><a href="employers.html">Employers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-nav__actions">
+      <a class="btn btn--outline btn--block" href="tel:+9647500000000">Call office</a>
+      <a class="btn btn--ghost btn--block" href="https://wa.me/9647500000000">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ PAGE HEAD ============================ -->
+  <div class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Visa Status</li>
+        </ol>
+      </nav>
+      <div class="page-head__inner">
+        <p class="eyebrow">Client service</p>
+        <h1 class="page-head__title">Check your visa status</h1>
+        <p class="section__lead">
+          Enter the visa key printed on your Aryos Group file receipt. Your case officer can
+          resend it any time by WhatsApp.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ LOOKUP ============================ -->
+  <section class="section" aria-labelledby="lookup-title">
+    <div class="container container--narrow">
+      <h2 class="sr-only" id="lookup-title">Visa key lookup</h2>
+
+      <div class="panel" data-reveal="up">
+        <form class="visa-form" data-visa-form novalidate>
+          <div class="field">
+            <label for="visa-key">Enter your visa key</label>
+            <input type="text" id="visa-key" name="visaKey" placeholder="ARY-XXXX-XXXX"
+                   autocomplete="off" spellcheck="false"
+                   aria-describedby="visa-help" required>
+            <p class="field__help" id="visa-help">
+              The key your case officer sent you. Capital letters are not required.
+              <br>Demo keys while the system is being set up: <code>ARY-2481</code>,
+              <code>ARY-7390</code>, <code>ARY-5162</code>, <code>ARY-6034</code>
+            </p>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Check Status</button>
+        </form>
+
+        <div class="visa-result" data-visa-result aria-live="polite" hidden></div>
+      </div>
+
+      <p class="note">
+        Statuses are updated by your case officer during office hours. If something looks wrong,
+        <a href="contact.html">contact us</a> with your reference number.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ STATUS LEGEND ============================ -->
+  <section class="section section--tint" aria-labelledby="legend-title">
+    <div class="container container--narrow">
+      <header class="section__head" data-reveal="up">
+        <p class="eyebrow">Understanding your status</p>
+        <h2 class="section__title" id="legend-title">What each status means</h2>
+      </header>
+
+      <dl class="status-legend" data-reveal-group="90">
+        <div data-reveal="up">
+          <dt><span class="status-pill" data-code="review">Under Review</span></dt>
+          <dd>Your file is complete and with the consulate or the employer. Nothing is needed
+              from you — we will contact you when the decision arrives.</dd>
+        </div>
+        <div data-reveal="up">
+          <dt><span class="status-pill" data-code="action">Need More Documents</span></dt>
+          <dd>Something is missing or unclear. The missing items are listed in your result box.
+              Send them by WhatsApp or bring the originals to the office.</dd>
+        </div>
+        <div data-reveal="up">
+          <dt><span class="status-pill" data-code="approved">Approved</span></dt>
+          <dd>The permit or employer approval is granted. Your case officer will book the visa
+              appointment and confirm your travel window.</dd>
+        </div>
+        <div data-reveal="up">
+          <dt><span class="status-pill" data-code="issued">Issued</span></dt>
+          <dd>The visa is in your passport or sent to your email. Keep a printed copy with you
+              when you travel.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container footer__grid" data-reveal-group="110">
+
+    <div class="footer__brand" data-reveal="up">
+      <span class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">
+          <span class="logo__name">ARYOS</span>
+          <span class="logo__sub">GROUP</span>
+        </span>
+      </span>
+      <p>
+        International recruitment for candidates from Iraq and the Kurdistan Region —
+        jobs, contracts and visa support across Europe and North America.
+      </p>
+    </div>
+
+    <nav class="footer__col" aria-label="Quick links" data-reveal="up">
+      <h2 class="footer__title">Quick links</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="visa.html">Visa Status</a></li>
+        <li><a href="employers.html">Employers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms &amp; Privacy</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col" data-reveal="up">
+      <h2 class="footer__title">Contact</h2>
+      <ul>
+        <li><a href="tel:+9647500000000">+964 750 000 0000</a></li>
+        <li><a href="https://wa.me/9647500000000">WhatsApp</a></li>
+        <li><a href="mailto:info@aryosgroup.com">info@aryosgroup.com</a></li>
+        <li>Gulan Street, Erbil, Iraq</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="container footer__bottom">
+    <p>&copy; <span data-year>2026</span> Aryos Group. All rights reserved.</p>
+    <p>Erbil · Berlin · Toronto</p>
+  </div>
+</footer>
+
+
+<!-- ============================ APPLY WIZARD ============================
+     Injected on every page. Opens when a candidate taps "Apply Now" on a job
+     card. Built as one overlay rather than a page so the candidate never
+     loses the job list behind them. -->
+<div class="apply" data-apply hidden>
+  <div class="apply__scrim" data-apply-close></div>
+
+  <div class="apply__panel" role="dialog" aria-modal="true"
+       aria-labelledby="apply-heading" data-apply-panel>
+
+    <header class="apply__head">
+      <div class="apply__head-row">
+        <p class="apply__job" data-apply-job>Application</p>
+        <button type="button" class="apply__close" data-apply-close aria-label="Close application">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <h2 class="sr-only" id="apply-heading">Job application</h2>
+      <div class="apply__progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+           aria-valuenow="0" data-apply-progress>
+        <span class="apply__progress-bar" data-apply-bar></span>
+      </div>
+      <p class="apply__count" data-apply-count aria-live="polite"></p>
+    </header>
+
+    <div class="apply__body" data-apply-body></div>
+
+    <footer class="apply__foot">
+      <button type="button" class="btn btn--ghost apply__back" data-apply-back>Back</button>
+      <button type="button" class="btn btn--primary apply__next" data-apply-next>Continue</button>
+    </footer>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
